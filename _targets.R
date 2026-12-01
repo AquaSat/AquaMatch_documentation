@@ -89,9 +89,20 @@ config_targets <- list(
     name = p2_cdom_drive_ids,
     command = tribble(
       ~name, ~id,
-      "p1_wqp_params_cdom_20251211.rds", "1yrt-koyMHOI1h4bjCHdxel2JK4PnTPh8",
-      "p2_site_counts_cdom_20251211.rds", "1z0tNj5Yx4HIYo4RnxJtVUWCu6b2oW4j6",
+      "p1_wqp_params_cdom_20251211.rds", "19GLCdAxq-c6feVNIp8Fh3VThoycoPwnW",
+      "p2_site_counts_cdom_20251211.rds", "1Phkz4oqkGrMngegczYMH8cDyPIo118Y-",
       "p3_documented_drops_cdom_20251211.rds", "1075OOxduJIcikKPgJRRxkSD6a6ztaAce"
+    ),
+    cue = tar_cue("always")
+  ),
+  
+  tar_target(
+    name = p2_wc_drive_ids,
+    command = tribble(
+      ~name, ~id,
+      "p1_wqp_params_wc_20260617.rds", "1Hgx8cSv-3tpl_7pVAUUWuET3XplmnyJO",
+      "p2_site_counts_wc_20260617.rds", "14WanXN1U0AWrR-mwApAVfW76_EWWtVZg",
+      "p3_documented_drops_wc_20260617.rds", "1kvmKlNyIgvW3fJphcLbsTcjXIucYLJIR"
     ),
     cue = tar_cue("always")
   ),
@@ -165,6 +176,17 @@ config_targets <- list(
     packages = c("tidyverse", "googledrive")
   ),  
   
+  # WC
+  tar_target(
+    name = p1_wqp_params_wc,
+    command = retrieve_data(target = "p1_wqp_params_wc",
+                            id_df = p2_wc_drive_ids,
+                            local_folder = "in/wc",
+                            google_email = p0_harmonization_config$google_email,
+                            stable_date = p0_harmonization_config$wc_stable_date),
+    packages = c("tidyverse", "googledrive")
+  ), 
+  
   # Site counts
   # Chl
   tar_target(
@@ -218,6 +240,17 @@ config_targets <- list(
                             local_folder = "in/cdom",
                             google_email = p0_harmonization_config$google_email,
                             stable_date = p0_harmonization_config$cdom_stable_date),
+    packages = c("tidyverse", "googledrive")
+  ),
+  
+  # WC
+  tar_target(
+    name = p2_site_counts_wc,
+    command = retrieve_data(target = "p2_site_counts_wc",
+                            id_df = p2_wc_drive_ids,
+                            local_folder = "in/wc",
+                            google_email = p0_harmonization_config$google_email,
+                            stable_date = p0_harmonization_config$wc_stable_date),
     packages = c("tidyverse", "googledrive")
   ),
   
@@ -277,6 +310,17 @@ config_targets <- list(
     packages = c("tidyverse", "googledrive")
   ),
   
+  # WC
+  tar_target(
+    name = p3_documented_drops_wc,
+    command = retrieve_data(target = "p3_documented_drops_wc",
+                            id_df = p2_wc_drive_ids,
+                            local_folder = "in/wc",
+                            google_email = p0_harmonization_config$google_email,
+                            stable_date = p0_harmonization_config$wc_stable_date),
+    packages = c("tidyverse", "googledrive")
+  ),
+  
   # Unit tables
   # Chla
   tar_file_read(
@@ -318,8 +362,17 @@ config_targets <- list(
     read = read_csv(file = !!.x)
   ),
   
-  # Some misc. needs specific to CDOM
-  # Tiering record
+  # WC
+  tar_file_read(
+    name = wc_unit_table,
+    command = "in/wc/wc_unit_table.csv",
+    cue = tar_cue("always"),
+    read = read_csv(file = !!.x)
+  ),
+  
+  # Some misc. needs specific to additional params
+  
+  # CDOM
   tar_file_read(
     name = cdom_tiering_record,
     command = "in/cdom/cdom_tiering_record.csv",
@@ -339,8 +392,22 @@ config_targets <- list(
     command = "in/cdom/cdom_misc_flag_table.csv",
     cue = tar_cue("always"),
     read = read_csv(file = !!.x)
-  )
+  ), 
   
+  # Water Color
+  tar_file_read(
+    name = wc_tiering_record,
+    command = "in/wc/wc_tiering_record.csv",
+    cue = tar_cue("always"),
+    read = read_csv(file = !!.x)
+  ),
+  
+  tar_file_read(
+    name = wc_param_changes_table,
+    command = "in/wc/wc_param_changes_table.csv",
+    cue = tar_cue("always"),
+    read = read_csv(file = !!.x)
+  )
   
 )
 

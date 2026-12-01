@@ -6,17 +6,32 @@
 ### Catalogue existing data
 
 The download process begins by using the {dataRetrieval} package to
-catalogue the data that is available in the WQP. To do this the user
-selects parameters of interest and their corresponding
-`characteristicName` for retrieving data from the WQP. Below are the
-current parameters and their `characteristicName`s as defined in the
-configuration YAML, `1_inventory/cfg/wqp_codes.yml`. Data for these
-parameters are requested from the WQP within a spatial grid that is
-mapped in the next section.
+catalogue the data that is available in the WQP. To do this we select
+parameters of interest and their corresponding `characteristicName` for
+retrieving data from the WQP.
+
+Our general process for selecting characteristic names is to review the
+Characteristics field on [Water Quality
+Portal](https://www.waterqualitydata.us/#advanced=true) for relevant
+keywords for our parameters of interest, download a subset of that data,
+and then perform iterative searches for key words related to the
+parameter within text in available metadata fields (e.g.,
+methods-related, units, USGS parameter codes, etc.). Final selected
+names are then reviewed for relevance to the target parameter and for
+completeness of the record to provide meaningful information to end
+users.
+
+Below are the current parameters and their `characteristicName`s as
+defined in the configuration YAML, `1_inventory/cfg/wqp_codes.yml`. Data
+for these parameters are requested from the WQP within a spatial grid
+that is mapped in the next section. Parameters included here are: cdom
+(colored dissolved organic matter), chlorophyll (chlorophyll a), doc
+(dissolved organic carbon), sdd (Secchi disk depth), tss (total
+suspended solids), wc (water color)
+
+<br>
 
 ``` r
-names_yaml <- names(yaml_contents)
-
 map_df(.x = names_yaml,
     .f = ~yaml_contents[.x] %>%
         as_tibble() %>%
@@ -444,6 +459,38 @@ UV Absorption, relative conc. of organic constituents
 
 </tr>
 
+<tr>
+
+<td style="text-align:left;vertical-align: top !important;" rowspan="3">
+
+wc
+</td>
+
+<td style="text-align:left;">
+
+Color
+</td>
+
+</tr>
+
+<tr>
+
+<td style="text-align:left;">
+
+Apparent color
+</td>
+
+</tr>
+
+<tr>
+
+<td style="text-align:left;">
+
+True color
+</td>
+
+</tr>
+
 </tbody>
 
 </table>
@@ -501,7 +548,7 @@ ggplot() +
 
 <figure>
 <img
-src="/Users/mbrousil/Documents/AquaMatch_documentation/chapters/02_download_files/figure-gfm/unnamed-chunk-3-1.png"
+src="/Users/mbrousil/Documents/AquaMatch_documentation/chapters/02_download_files/figure-gfm/unnamed-chunk-4-1.png"
 alt="A map of the spatial distribution of raw data downloaded from the Water Quality Portal within the conterminous United States." />
 <figcaption aria-hidden="true">A map of the spatial distribution of raw
 data downloaded from the Water Quality Portal within the conterminous
@@ -537,7 +584,7 @@ ggplot() +
 
 <figure>
 <img
-src="/Users/mbrousil/Documents/AquaMatch_documentation/chapters/02_download_files/figure-gfm/unnamed-chunk-4-1.png"
+src="/Users/mbrousil/Documents/AquaMatch_documentation/chapters/02_download_files/figure-gfm/unnamed-chunk-5-1.png"
 alt="A map of the spatial distribution of raw data downloaded from the Water Quality Portal within the state of Alaska." />
 <figcaption aria-hidden="true">A map of the spatial distribution of raw
 data downloaded from the Water Quality Portal within the state of
@@ -573,7 +620,7 @@ ggplot() +
 
 <figure>
 <img
-src="/Users/mbrousil/Documents/AquaMatch_documentation/chapters/02_download_files/figure-gfm/unnamed-chunk-5-1.png"
+src="/Users/mbrousil/Documents/AquaMatch_documentation/chapters/02_download_files/figure-gfm/unnamed-chunk-6-1.png"
 alt="A map of the spatial distribution of raw data downloaded from the Water Quality Portal within the state of Hawaii." />
 <figcaption aria-hidden="true">A map of the spatial distribution of raw
 data downloaded from the Water Quality Portal within the state of
@@ -610,7 +657,7 @@ ggplot() +
 
 <figure>
 <img
-src="/Users/mbrousil/Documents/AquaMatch_documentation/chapters/02_download_files/figure-gfm/unnamed-chunk-6-1.png"
+src="/Users/mbrousil/Documents/AquaMatch_documentation/chapters/02_download_files/figure-gfm/unnamed-chunk-7-1.png"
 alt="A map of the spatial distribution of raw data downloaded from the Water Quality Portal within American Samoa." />
 <figcaption aria-hidden="true">A map of the spatial distribution of raw
 data downloaded from the Water Quality Portal within American
@@ -646,7 +693,7 @@ ggplot() +
 
 <figure>
 <img
-src="/Users/mbrousil/Documents/AquaMatch_documentation/chapters/02_download_files/figure-gfm/unnamed-chunk-7-1.png"
+src="/Users/mbrousil/Documents/AquaMatch_documentation/chapters/02_download_files/figure-gfm/unnamed-chunk-8-1.png"
 alt="A map of the spatial distribution of raw data downloaded from the Water Quality Portal within Guam and the Commonwealth of the Northern Mariana Islands." />
 <figcaption aria-hidden="true">A map of the spatial distribution of raw
 data downloaded from the Water Quality Portal within Guam and the
@@ -683,7 +730,7 @@ ggplot() +
 
 <figure>
 <img
-src="/Users/mbrousil/Documents/AquaMatch_documentation/chapters/02_download_files/figure-gfm/unnamed-chunk-8-1.png"
+src="/Users/mbrousil/Documents/AquaMatch_documentation/chapters/02_download_files/figure-gfm/unnamed-chunk-9-1.png"
 alt="A map of the spatial distribution of raw data downloaded from the Water Quality Portal within Puerto Rico and the United States Virgin Islands." />
 <figcaption aria-hidden="true">A map of the spatial distribution of raw
 data downloaded from the Water Quality Portal within Puerto Rico and the

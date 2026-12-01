@@ -29,6 +29,9 @@ bookdown_targets_list <- list(
   tar_file(cdom_harmonization_rmd,
            "bookdown_raw/08_cdom_harmonization.Rmd"),
   
+  tar_file(wc_harmonization_rmd,
+           "bookdown_raw/09_wc_harmonization.Rmd"),
+  
   tar_file(notes_rmd,
            "bookdown_raw/notes.Rmd"),
   
@@ -60,7 +63,8 @@ bookdown_targets_list <- list(
           p2_site_counts_doc,
           p2_site_counts_sdd,
           p2_site_counts_tss,
-          p2_site_counts_cdom
+          p2_site_counts_cdom,
+          p2_site_counts_wc
         ),
         global_grid = p1_global_grid,
         yaml_contents = list(
@@ -68,7 +72,8 @@ bookdown_targets_list <- list(
           doc = p1_wqp_params_doc$doc,
           sdd = p1_wqp_params_sdd$sdd,
           tss = p1_wqp_params_tss$tss,
-          cdom = p1_wqp_params_cdom$cdom
+          cdom = p1_wqp_params_cdom$cdom,
+          wc = p1_wqp_params_wc$water_color
         )),
       output_file = "02_download",
       output_dir = "chapters") %>%
@@ -172,6 +177,24 @@ bookdown_targets_list <- list(
   ),
   
   tar_target(
+    wc_harmonization_report,
+    render(
+      wc_harmonization_rmd,
+      params = list(
+        documented_drops = p3_documented_drops_wc,
+        wc_chars = p1_wqp_params_wc$water_color,
+        tiering_record = wc_tiering_record,
+        wc_unit_table = wc_unit_table,
+        param_change_table = wc_param_changes_table),
+      output_file = "09_wc_harmonization",
+      output_dir = "chapters") %>%
+      change_ext(inext = "md", outext = "Rmd"),
+    format = "file",
+    packages = c("tidyverse", "bookdown", "ggrepel", "viridis", "kableExtra",
+                 "rmarkdown", "scales")
+  ),
+  
+  tar_target(
     notes,
     render(
       notes_rmd,
@@ -206,6 +229,7 @@ bookdown_targets_list <- list(
                               sdd_harmonization_report,
                               tss_harmonization_report,
                               cdom_harmonization_report,
+                              wc_harmonization_report,
                               notes,
                               references)),
     cue = tar_cue("always")

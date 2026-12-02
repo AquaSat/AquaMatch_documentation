@@ -123,7 +123,7 @@ activitycommenttext-fail-detects-3
 resultcommenttext-fail-detects-5
 resultlaboratorycommenttext-fail-detects-3
 resultdetectionconditiontext-fail-detects-3
-resultmeasurevalue_original-fail-detects-3
+resultmeasurevalue_original-fail-detects-no-matches
 clean-mdls-3
 clean-approximate-values-3
 clean-values-with-greater-than-data-4
@@ -147,7 +147,7 @@ activitycommenttext-fail-detects-4
 resultcommenttext-fail-detects-6
 resultlaboratorycommenttext-fail-detects-4
 resultdetectionconditiontext-fail-detects-no-matches
-resultmeasurevalue_original-fail-detects-4
+resultmeasurevalue_original-fail-detects-3
 clean-mdls-4
 clean-approximate-values-4
 clean-values-with-greater-than-data-5

@@ -356,9 +356,7 @@ Below are pie charts that break down the number of failure detections by column.
 
 <img src="in/cdom/cdom_ResultDetectionConditionText_fail_pie.png" alt="ResultDetectionConditionText failure detects" width="650"/>
 
-#### ResultMeasureValue_original fail detects
-
-<img src="in/cdom/cdom_ResultMeasureValue_original_fail_pie.png" alt="ResultMeasureValue_original failure detects" width="650"/>
+#### ResultMeasureValue_original fail detects (No matches)
 
 <br>
 

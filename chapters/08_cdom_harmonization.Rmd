@@ -642,9 +642,7 @@ therefore, failure phrases are not mutually exclusive.
 
 <img src="in/cdom/cdom_ResultDetectionConditionText_fail_pie.png" alt="ResultDetectionConditionText failure detects" width="650"/>
 
-#### ResultMeasureValue_original fail detects
-
-<img src="in/cdom/cdom_ResultMeasureValue_original_fail_pie.png" alt="ResultMeasureValue_original failure detects" width="650"/>
+#### ResultMeasureValue_original fail detects (No matches)
 
 <br>
 

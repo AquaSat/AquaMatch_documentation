@@ -2,7 +2,9 @@
 author: "ROSSyndicate"
 date: "`r Sys.Date()`"
 output:
-  bookdown::gitbook: default
+  bookdown::gitbook:
+    self_contained: true
+    code_folding: hide
 documentclass: book
 editor_options: 
   markdown: 

@@ -723,7 +723,7 @@ Finally, we group the data into three tiers as described in *Tiering, flagging, 
 
 <br>
 
-At this point we export a file (`in/chla/chla_tiering_record.csv`) that contains a record of how specific method text was tiered and how many row counts corresponded to each method.
+At this point we export a file (`3_harmonize/out/chla_tiering_record.csv`) that contains a record of how specific method text was tiered and how many row counts corresponded to each method.
 
 <br>
 

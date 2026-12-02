@@ -43,6 +43,6 @@ If you use this data harmonization pipeline or the associated code in your resea
   author={Brousil, Matthew R. and Steele, Bethel G. and De La Torre, Juan and Willi, Katie and Ross, Matthew R.V.},
   year={2026},
   organization={ROSSyndicate},
-  url={[https://aquasat.github.io/AquaMatch_documentation/](https://aquasat.github.io/AquaMatch_documentation/)}
+  url={https://aquasat.github.io/AquaMatch_documentation/}
 }
 ```

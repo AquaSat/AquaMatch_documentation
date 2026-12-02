@@ -133,9 +133,9 @@ failure phrases are not mutually exclusive.
 
 <img src="in/chla/chla_ResultLaboratoryCommentText_fail_pie.png" alt="ResultLaboratoryCommentText failure detects" width="650"/>
 
-#### ResultCommentText fail detects
+#### ResultMeasureValue_original fail detects
 
-<img src="in/chla/chla_ResultCommentText_fail_pie.png" alt="ResultCommentText failure detects" width="650"/>
+<img src="in/chla/chla_ResultMeasureValue_original_fail_pie.png" alt="ResultMeasureValue_original failure detects" width="650"/>
 
 <br>
 
@@ -483,7 +483,7 @@ by `CharacteristicName`:
 
 <br>
 
-<img src="in/chla/chla_charname_dists.png" alt="Distribution of chl *a* values by CharacteristicName" width="650"/>
+<img src="in/chla/chla_charname_dists.png" alt="Distribution of chl a values by CharacteristicName" width="650"/>
 
 <br>
 
@@ -555,11 +555,11 @@ flagging, and quality control philosophy*. These tiers are:
 
 <!-- Table created with https://www.tablesgenerator.com/markdown_tables -->
 
-| Tier | Name | Description | Chl *a* details |  |
-|----|----|----|----|----|
-| 0 | Restrictive | Data that are verifiably self-similar across organizations and time-periods and can be considered highly reliable and interoperable | Includes records using HPLC methods |  |
-| 1 | Narrowed | Data that we have good reason to believe are self-similar, but for which we can’t verify full interoperability across data providers | Spectrophotometer and fluorometer methods that **are also** pheophytin-corrected ***OR*** records where `USGSPCode` is 32209 |  |
-| 2 | Inclusive | Data that are assumed to be reliable and are harmonized to our best ability given the information available from the data provider. This tier includes `NA` or non-resolvable descriptions for the analytical method, which often make up the majority of methods descriptions for any given parameter | All other records by default, including `NA` methods and *in situ* probes |  |
+| Tier | Name | Description | Chl *a* details |
+|----|----|----|----|
+| 0 | Restrictive | Data that are verifiably self-similar across organizations and time-periods and can be considered highly reliable and interoperable | Includes records using HPLC methods |
+| 1 | Narrowed | Data that we have good reason to believe are self-similar, but for which we can’t verify full interoperability across data providers | Spectrophotometer and fluorometer methods that **are also** pheophytin-corrected ***OR*** records where `USGSPCode` is 32209 |
+| 2 | Inclusive | Data that are assumed to be reliable and are harmonized to our best ability given the information available from the data provider. This tier includes `NA` or non-resolvable descriptions for the analytical method, which often make up the majority of methods descriptions for any given parameter | All other records by default, including `NA` methods and *in situ* probes |
 
 <br>
 
@@ -577,9 +577,10 @@ correction to use the `p3_chla_preagg_grouped` dataset.
 
 <br>
 
-At this point we export a file (`in/chla/chla_tiering_record.csv`) that
-contains a record of how specific method text was tiered and how many
-row counts corresponded to each method.
+At this point we export a file
+(`3_harmonize/out/chla_tiering_record.csv`) that contains a record of
+how specific method text was tiered and how many row counts corresponded
+to each method.
 
 <br>
 
@@ -611,7 +612,7 @@ analytical method, and anything with tier of 2 is given a field flag of
 2 due to the ambiguity associated with those observations’ analytical
 methods and corresponding sampling methods.
 
-The following rules are used for chlorophyll a field sampling flags:
+The following rules are used for chlorophyll *a* field sampling flags:
 
 - **Flag 0**: Restrictive and narrowed tiers with in vitro field methods
 - **Flag 1**: Restrictive and narrowed tiers with in situ field methods
@@ -696,7 +697,7 @@ harmonized and aggregated chlorophyll *a* dataset.
 
 <br>
 
-### Harmonized chlorophyll a
+### Harmonized chlorophyll *a*
 
 At this point the harmonization of the chlorophyll *a* data from the WQP
 is complete and we export the final dataset for use later in the
@@ -711,26 +712,26 @@ the dataset:
 
 <br>
 
-<img src="in/chla/chla_tier_dists_postagg.png" alt="Distribution of chl *a* values by tier" width="650"/>
+<img src="in/chla/chla_tier_dists_postagg.png" alt="Distribution of chl a values by tier" width="650"/>
 
-<img src="in/chla/chla_tier_cv_dists_postagg.png" alt="Distribution of chl *a* CVs by tier" width="650"/>
+<img src="in/chla/chla_tier_cv_dists_postagg.png" alt="Distribution of chl a CVs by tier" width="650"/>
 
 <br>
 
 2.  Maps showing the geographic distribution of records by tier within
     the US:
 
-<img src="in/chla/chlorophyll_tier_hex_map.png" alt="Geographic distribution of chl *a* records by tier in the conterminous US" width="650"/>
+<img src="in/chla/chlorophyll_tier_hex_map.png" alt="Geographic distribution of chl a records by tier in the conterminous US" width="650"/>
 
 <br>
 
 3.  Lastly, bar charts showing the distribution of values by tier across
     years, months, and days of the week:
 
-<img src="in/chla/chlorophyll_year_tier_chart.png" alt="Temporal distribution of chl *a* records by tier across years" width="650"/>
+<img src="in/chla/chlorophyll_year_tier_chart.png" alt="Temporal distribution of chl a records by tier across years" width="650"/>
 
-<img src="in/chla/chlorophyll_month_tier_chart.png" alt="Temporal distribution of chl *a* records by tier across months" width="650"/>
+<img src="in/chla/chlorophyll_month_tier_chart.png" alt="Temporal distribution of chl a records by tier across months" width="650"/>
 
-<img src="in/chla/chlorophyll_wday_tier_chart.png" alt="Temporal distribution of chl *a* records by tier across days of the week" width="650"/>
+<img src="in/chla/chlorophyll_wday_tier_chart.png" alt="Temporal distribution of chl a records by tier across days of the week" width="650"/>
 
 <br>

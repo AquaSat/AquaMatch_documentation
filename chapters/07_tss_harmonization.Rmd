@@ -658,9 +658,10 @@ flagging, and quality control philosophy*. These tiers are:
 
 <br>
 
-At this point we export a file (`in/tss/tss_tiering_record.csv`) that
-contains a record of how specific method text was tiered and how many
-row counts corresponded to each method.
+At this point we export a file
+(`3_harmonize/out/tss_tiering_record.csv`) that contains a record of how
+specific method text was tiered and how many row counts corresponded to
+each method.
 
 <br>
 

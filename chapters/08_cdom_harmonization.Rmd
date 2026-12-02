@@ -1162,11 +1162,12 @@ flagging, and quality control philosophy*. Broadly, these tiers are:
 
 <br>
 
-At this point we create a file (`in/cdom/cdom_tiering_record.csv`) that
-contains a record of how specific method text was tiered and how many
-row counts corresponded to each method. This file is also included as an
-interactive HTML table below, in order to illustrate how the specifics
-of each tiering decision in the table above are carried out.
+At this point we create a file
+(`3_harmonize/out/cdom_tiering_record.csv`) that contains a record of
+how specific method text was tiered and how many row counts corresponded
+to each method. This file is also included as an interactive HTML table
+below, in order to illustrate how the specifics of each tiering decision
+in the table above are carried out.
 
 ``` r
 tiering_record %>%

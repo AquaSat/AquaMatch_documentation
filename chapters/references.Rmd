@@ -98,9 +98,8 @@ Water Resources Division, U.S. Geological Survey, 1981, River basins of
 the United States: the Columbia: General Information Product, 4 p.,
 <https://doi.org/10.3133/70039373>.
 
-Wetzel, R. G. 2024. Wetzel’s limnology: lake and river ecosystems,
-Fourth edition. I.D. Jones and J.P. Smol (eds.). Academic Press, an
-imprint of Elsevier.
+Wetzel, R. G. 2001. Limnology: lake and river ecosystems, Third edition.
+San Diego: Academic Press.
 
 Yates, C. A. and others. 2023. Determining patterns in the composition
 of dissolved organic matter in fresh waters according to land use and

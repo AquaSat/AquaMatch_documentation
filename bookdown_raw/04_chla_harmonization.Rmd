@@ -982,12 +982,22 @@ Below are several sets of figures illustrating different qualities of the datase
 
 <br>
 
-3. Lastly, bar charts showing the distribution of values by tier across years, months, and days of the week:
+3. Bar charts showing the distribution of values by tier across years, months, and days of the week:
 
 <img src="in/chla/chlorophyll_year_tier_chart.png" alt="Temporal distribution of chl a records by tier across years" width="650"/>
 
 <img src="in/chla/chlorophyll_month_tier_chart.png" alt="Temporal distribution of chl a records by tier across months" width="650"/>
 
 <img src="in/chla/chlorophyll_wday_tier_chart.png" alt="Temporal distribution of chl a records by tier across days of the week" width="650"/>
+
+<br>
+
+4. Lastly, bar charts showing the distribution of depth values by parameter, location type, and tier. The chlorophyll *a* workflow did not apply the depth filter described for other parameters (removal of depths > 592 m, the deepest point in a lake in the U.S.), so records whose depth has an absolute value greater than 592 m (8 `harmonized_discrete_depth_value` records, plus 20 `harmonized_top_depth_value` and 23 `harmonized_bottom_depth_value` records at -888 m) are left out of these plots only. They remain in the dataset.
+
+<img src="in/chla/chla_tier_top_depth_dist_postagg.png" alt="Distribution of harmonized_top_depth_value column values by parameter, tier, and ResolvedMonitoringLocationTypeName" width="650"/>
+
+<img src="in/chla/chla_tier_bottom_depth_dist_postagg.png" alt="Distribution of harmonized_bottom_depth_value column values by parameter, tier, and ResolvedMonitoringLocationTypeName" width="650"/>
+
+<img src="in/chla/chla_tier_discrete_depth_dist_postagg.png" alt="Distribution of harmonized_discrete_depth_value column values by parameter, tier, and ResolvedMonitoringLocationTypeName" width="650"/>
 
 <br>

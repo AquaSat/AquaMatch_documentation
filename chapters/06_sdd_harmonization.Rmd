@@ -670,13 +670,23 @@ the dataset:
 
 <br>
 
-3.  Lastly, bar charts showing the distribution of values by tier across
-    years, months, and days of the week:
+3.  Bar charts showing the distribution of values by tier across years,
+    months, and days of the week:
 
 <img src="in/sdd/sdd_year_tier_chart.png" alt="Temporal distribution of SDD records by tier across years" width="650"/>
 
 <img src="in/sdd/sdd_month_tier_chart.png" alt="Temporal distribution of SDD records by tier across months" width="650"/>
 
 <img src="in/sdd/sdd_wday_tier_chart.png" alt="Temporal distribution of SDD records by tier across days of the week" width="650"/>
+
+<br>
+
+4.  Lastly, a bar chart showing the distribution of bottom depth values
+    by parameter, location type, and tier. The
+    `harmonized_top_depth_value` and `harmonized_discrete_depth_value`
+    columns contain no values for Secchi disk depth records, so only
+    `harmonized_bottom_depth_value` is shown:
+
+<img src="in/sdd/sdd_tier_bottom_depth_dist_postagg.png" alt="Distribution of harmonized_bottom_depth_value column values by parameter, tier, and ResolvedMonitoringLocationTypeName" width="650"/>
 
 <br>

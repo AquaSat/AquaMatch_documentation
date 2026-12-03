@@ -721,7 +721,7 @@ Finally, we group the data into three tiers as described in *Tiering, flagging, 
 | 2 | Inclusive | Data that are assumed to be reliable and are harmonized to our best  ability given the information available from the data provider. This  tier includes  NA or non-resolvable descriptions for the  analytical method, which often make up the majority of methods  descriptions for any given parameter | Includes records that meet one of the following criteria: Have NA values in ResultAnalyticalMethod.MethodName or SampleCollectionEquipmentName; have ActivityCommentText values indicating low-flow conditions; are TSS samples that were taken at depth or with a pump; are non-USGS, SSC samples that were **not** taken at depth or with a pump; or have ResultAnalyticalMethod.MethodName values with 15 or fewer total records and which are not clearly standard SSC or TSS methods. We checked for sampling at depth or with a pump by checking for records that mention "pump", "peristaltic", "niskin", "van dorn", or "Kemmerer" in the SampleCollectionEquipmentName column or have one of the following phrases in the ActivityCommentText column: "Activity Relative Depth: Bottom", "Activity Relative Depth: Near Bottom",  "Activity Relative Depth: Midwater", "Relative Depth = Below Thermocline", "hypolimnion". |
 <br>
 
-At this point we export a file (`in/tss/tss_tiering_record.csv`) that contains a record of how specific method text was tiered and how many row counts corresponded to each method.
+At this point we export a file (`3_harmonize/out/tss_tiering_record.csv`) that contains a record of how specific method text was tiered and how many row counts corresponded to each method.
 
 <br>
 

@@ -40,11 +40,13 @@ default:
 use_stable:
   google_email: ""
   download_repo_directory: "../AquaMatch_download_WQP/"
+  cdom_stable_date: "20251211"
   chl_stable_date: "20240701" #YYYYMMDD format
   doc_stable_date: "20240701" #YYYYMMDD format
   sdd_stable_date: "20240701" #YYYYMMDD format
   tc_stable_date: "20240701" #YYYYMMDD format
-  tss_stable_date: "20241205" #YYYYMMDD format
+  tss_stable_date: "20250430" #YYYYMMDD format
+  wc_stable_date: "20260617"
   general_stable_date: "20240701" #YYYYMMDD format
   drive_project_folder: "" # folder name must end with "/", if you use a nested
   # folder location, you will need to create that folder structure before using 
@@ -60,6 +62,7 @@ admin_update:
   sdd_stable_date: "20240701" #YYYYMMDD format
   tc_stable_date: "20240701" #YYYYMMDD format
   tss_stable_date: "20250430" #YYYYMMDD format
+  wc_stable_date: "20260617"
   general_stable_date: "20240701" #YYYYMMDD format
   drive_project_folder: "~/aquamatch_download_wqp/" # folder name must end with "/", 
   # if you use a nested  folder location, you will need to create that folder 

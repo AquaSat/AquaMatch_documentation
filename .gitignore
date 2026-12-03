@@ -51,3 +51,7 @@ scratch.R
 **.rds
 
 .DS_Store
+HANDOFF.md
+
+# Stray knit output; pipeline renders references.Rmd into chapters/
+bookdown_raw/references.md
